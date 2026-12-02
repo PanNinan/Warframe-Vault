@@ -1,0 +1,8 @@
+.obsidian/workspace*
+.obsidian/cache/
+.trash/
+99_草稿Drafts/_attachments/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
